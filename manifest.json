@@ -1,0 +1,49 @@
+{
+  "name": "MM Media Studio Pro",
+  "short_name": "MM Studio",
+  "description": "Professional Client-Side Media, PDF, Image, Audio & Document Processing Suite",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0A0A0B",
+  "theme_color": "#C3073F",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect rx='36' fill='%23C3073F' width='200' height='200'/%3E%3Ctext x='50%25' y='54%25' font-size='104' text-anchor='middle' dominant-baseline='middle' fill='white'%3E%F0%9F%92%A0%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect rx='90' fill='%23C3073F' width='512' height='512'/%3E%3Ctext x='50%25' y='54%25' font-size='270' text-anchor='middle' dominant-baseline='middle' fill='white'%3E%F0%9F%92%A0%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["productivity", "utilities", "business"],
+  "shortcuts": [
+    {
+      "name": "OCR Text Extractor",
+      "short_name": "OCR",
+      "description": "Extract text from images and PDFs",
+      "url": "./?tool=ocr-extract"
+    },
+    {
+      "name": "PDF Merge",
+      "short_name": "PDF Merge",
+      "description": "Combine multiple PDFs",
+      "url": "./?tool=pdf-multi-merge"
+    },
+    {
+      "name": "Invoice Scanner",
+      "short_name": "Scanner",
+      "description": "Scan and optimize receipts",
+      "url": "./?tool=invoice-scanner"
+    },
+    {
+      "name": "Signature Extractor",
+      "short_name": "Signature",
+      "description": "Extract ink signatures to transparent PNG",
+      "url": "./?tool=signature-extract"
+    }
+  ]
+}

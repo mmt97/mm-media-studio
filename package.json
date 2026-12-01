@@ -1,0 +1,14 @@
+{
+  "name": "mm-media-studio",
+  "version": "3.0.0",
+  "description": "MM Media Studio Pro - Client-side Media, PDF, Image, Audio & Utility Suite",
+  "scripts": {
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.0.0",
+    "vitest": "^2.0.0"
+  }
+}
